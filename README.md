@@ -1,8 +1,6 @@
 # muse-soul-kit
 
 > Give your Meta Muse a real personality — modular `SOUL.md` templates, anti-robot tone rules, style packs, and multi-mode switching.
->
-> 幫你的 Meta Muse 打造真正「不像機器人」的專屬角色：通用靈魂骨架、去 AI 味語氣規則、5 種可替換風格包、四模式切換，以及互動式捏角色 Skill。
 
 Extracted and de-branded from **Cyrene-Agent**'s persona architecture (`soul.md`, `styles/`, `tone-rules.md`, and mode separation). Works with **any** original or custom character.
 
