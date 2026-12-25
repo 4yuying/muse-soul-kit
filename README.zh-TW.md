@@ -1,6 +1,6 @@
 # muse-soul-kit
 
-[English](./README.md) | **繁體中文 (台灣)**
+[English](./README.md) | **繁體中文 (台灣)** | [日本語](./README.ja.md)
 
 > 幫你的 Meta Muse 打造真正不像機器人的專屬角色：通用 `SOUL.md` 骨架、去 AI 味語氣規則、5 種風格包與四模式切換。
 
@@ -14,13 +14,13 @@
 
 ---
 
-## 安全安裝流程（固定版本 `v0.3.0`）
+## 安全安裝流程（固定版本 `v0.3.1`）
 
 本專案**不會自動執行任何腳本**（詳見 [`install-manifest.json`](./install-manifest.json)）。
 
-1. **唯讀審查**（使用固定 tag `v0.3.0`，避免追隨浮動的 `main`）：
+1. **唯讀審查**（使用固定 tag `v0.3.1`，避免追隨浮動的 `main`）：
    ```bash
-   git clone --branch v0.3.0 --depth 1 https://github.com/4yuying/muse-soul-kit.git
+   git clone --branch v0.3.1 --depth 1 https://github.com/4yuying/muse-soul-kit.git
    ```
    先檢視 `install-manifest.json` 與 [`docs/MERGE_MAP.md`](./docs/MERGE_MAP.md)。
 2. **備份**既有的 `SOUL.md`（例如另存成 `SOUL.backup.md`）。

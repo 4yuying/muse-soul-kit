@@ -2,6 +2,14 @@
 
 All notable changes to `muse-soul-kit` are documented in this file.
 
+## [0.3.1] - 2026-12-25
+
+### Added
+- Traditional Chinese voice samples and Chinese AI-slop word list in `templates/VOICE_CALIBRATION.md`.
+- Traditional Chinese 5-line version and post-compaction placement note in `templates/SOUL_ANCHOR.md`.
+- `README.ja.md` and unified EN / zh-TW / JA language-switcher header.
+- Release checksums published as `SHA256SUMS.txt` on the `v0.3.1` GitHub Release.
+
 ## [0.3.0] - 2026-12-25
 
 ### Added
