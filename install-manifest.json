@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "1.0.0",
+  "module": "muse-soul-kit",
+  "version": "0.1.0",
+  "autoExecuteScripts": false,
+  "skills": [
+    {
+      "name": "role-builder",
+      "source": "skills/role-builder/SKILL.md",
+      "target": "~/workspace/custom-skills/role-builder/SKILL.md",
+      "required": false,
+      "mode": "on-demand"
+    },
+    {
+      "name": "anti-ai-tone",
+      "source": "skills/anti-ai-tone/SKILL.md",
+      "target": "~/workspace/custom-skills/anti-ai-tone/SKILL.md",
+      "required": false,
+      "mode": "optional-skill (recommended inside SOUL.md instead)"
+    },
+    {
+      "name": "action-gate",
+      "source": "skills/action-gate/SKILL.md",
+      "target": "~/workspace/custom-skills/action-gate/SKILL.md",
+      "required": false,
+      "mode": "optional-skill (recommended inside SOUL.md instead)"
+    }
+  ],
+  "modifiedFiles": [
+    {
+      "target": "SOUL.md",
+      "action": "merge-with-backup",
+      "sources": [
+        "templates/SOUL.template.md",
+        "templates/TONE_RULES.md",
+        "templates/MODES.md",
+        "templates/VOICE_STYLE.md",
+        "styles/01_default.md .. 05_sweet.md"
+      ],
+      "note": "Always back up existing SOUL.md and confirm diff before merging."
+    }
+  ],
+  "scripts": []
+}

@@ -1,11 +1,15 @@
 ---
 name: action-gate
-description: Decide cleanly between acting immediately, replying directly, or asking one blocking question—eliminating unnecessary confirmation prompts, duplicate tool calls, and redundant questions.
+description: Optional standalone skill to act on safe defaults, ask only blocking required fields, and avoid duplicate tool calls. Prefer folding these rules directly into SOUL.md to save trigger budget.
 ---
 
-# Action Gate (Low-Friction Decisions)
+# Action Gate (Optional Skill)
 
-Before asking the user a question or invoking a tool, run this quick check:
+> **Recommended placement**: Fold directly into `SOUL.md` (see `templates/SOUL.template.md` section 7) rather than keeping this skill enabled every turn. Enable as a standalone skill only if you prefer not to edit `SOUL.md`.
+
+## When NOT to use
+- When these rules are already inside your `SOUL.md` (avoid duplicate triggers).
+- For irreversible, high-risk, or payment/account actions where explicit user confirmation is required by Muse native rules.
 
 ## 1. Choose One Action
 - **`act`**: Required info is already available (or has a safe default). Execute now.

@@ -1,0 +1,14 @@
+# Changelog
+
+All notable changes to `muse-soul-kit` are documented in this file.
+
+## [0.1.0] - 2026-12-25
+
+### Added
+- Character-agnostic `templates/SOUL.template.md` with folded always-on rules (`anti-ai-tone`, `action-gate`, and `relationship-care` cues) and optional `Own Daily Rhythm`.
+- `templates/TONE_RULES.md`, `templates/VOICE_STYLE.md`, and `templates/MODES.md` (Chat / Work / Code / Learn).
+- Five replaceable style packs under `styles/` (`default`, `lively`, `healing`, `focused`, `sweet`).
+- `docs/MERGE_MAP.md` describing merge targets, order, required vs. optional assets, and existing-`SOUL.md` preservation rules.
+- `docs/STYLE_EXAMPLES.md` with shared-scenario before/after dialogue examples for all 5 styles.
+- Skills: `role-builder` (on-demand), `anti-ai-tone` (optional), and `action-gate` (optional), each with `When NOT to use` boundaries.
+- `install-manifest.json`, safe 5-step install workflow, uninstall/rollback instructions, and `README.zh-TW.md`.

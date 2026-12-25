@@ -1,5 +1,7 @@
 # muse-soul-kit
 
+**English** | [繁體中文 (台灣)](./README.zh-TW.md)
+
 > Give your Meta Muse a real personality — modular `SOUL.md` templates, anti-robot tone rules, style packs, and multi-mode switching.
 
 Extracted and de-branded from **Cyrene-Agent**'s persona architecture (`soul.md`, `styles/`, `tone-rules.md`, and mode separation). Works with **any** original or custom character.
@@ -15,41 +17,50 @@ When people build an AI partner in Muse, three problems happen fast:
 
 `muse-soul-kit` separates **who your partner is** (`SOUL.md`), **how they sound** (`TONE_RULES.md` + `styles/`), and **what job they're doing** (`MODES.md`).
 
----
-
-## Quick Start (3 Minutes)
-
-### Option 0: One-Sentence Auto-Install (Recommended)
-```text
-Please clone https://github.com/4yuying/muse-soul-kit (or pull if already cloned), and follow skills/role-builder/SKILL.md to help me design my AI partner's SOUL.md.
-```
-
-### Option 1: Use the Interactive Role Builder Skill
-1. Copy [`skills/role-builder/SKILL.md`](./skills/role-builder/SKILL.md) and paste it into your Muse chat.
-2. Say: *"Help me build my AI partner's SOUL.md."*
-3. Answer a few quick questions, then paste the generated text into **Identity → Soul (`SOUL.md`)**.
-
-### Option 2: Customize the Template Yourself
-1. Start from [`templates/SOUL.template.md`](./templates/SOUL.template.md).
-2. Append [`templates/TONE_RULES.md`](./templates/TONE_RULES.md) to eliminate robotic phrasing.
-3. *(Optional)* Mix in one style pack from [`styles/`](./styles/) (`default`, `lively`, `healing`, `focused`, `sweet`).
-4. Paste [`templates/MODES.md`](./templates/MODES.md) if you want consistent persona across Chat / Work / Code / Learn.
-
-### Persistent `custom-skills/` install
-```bash
-cp -r skills/* ~/workspace/custom-skills/
-```
+> **Trigger budget tip**: Always-on rules (`anti-ai-tone`, `action-gate`, and `relationship-care`) are already folded into [`templates/SOUL.template.md`](./templates/SOUL.template.md). Their standalone skill folders are marked **optional** so they don't compete for skill triggers.
 
 ---
+
+## Safe Installation Workflow (v0.1.0)
+
+No scripts are executed automatically (see [`install-manifest.json`](./install-manifest.json)).
+
+1. **Read-only inspect** (pinned release tag `v0.1.0`):
+   ```bash
+   git clone --branch v0.1.0 --depth 1 https://github.com/4yuying/muse-soul-kit.git
+   ```
+   Review `install-manifest.json`, [`docs/MERGE_MAP.md`](./docs/MERGE_MAP.md), and any file you plan to adopt.
+2. **Back up** your current `SOUL.md` (e.g., copy to `SOUL.backup.md`).
+3. **Preview / diff** the planned merge against your existing `SOUL.md` (keep your existing name, identity, and custom boundaries).
+4. **Confirm** explicitly before saving any changes.
+5. **Apply** only what you need—e.g. `SOUL.template.md`, one style from `styles/` (preview in [`docs/STYLE_EXAMPLES.md`](./docs/STYLE_EXAMPLES.md)), and optionally copy `skills/role-builder/` into `~/workspace/custom-skills/`.
+
+### Uninstall / Rollback
+- Restore your backed-up `SOUL.backup.md` over `SOUL.md`.
+- Remove any copied folders from `~/workspace/custom-skills/` (`role-builder`, `anti-ai-tone`, `action-gate`).
+
+---
+
+## Docs & Guides
+- [`docs/MERGE_MAP.md`](./docs/MERGE_MAP.md) — exact target file, order, required vs. optional status, and preservation rules
+- [`docs/STYLE_EXAMPLES.md`](./docs/STYLE_EXAMPLES.md) — before/after dialogue examples across all 5 styles on the same scenarios
+- [`install-manifest.json`](./install-manifest.json) — machine-readable install manifest
+- [`CHANGELOG.md`](./CHANGELOG.md) — release history
 
 ## Structure
 
 ```text
 muse-soul-kit/
 ├── README.md
+├── README.zh-TW.md
+├── CHANGELOG.md
+├── install-manifest.json
 ├── LICENSE
+├── docs/
+│   ├── MERGE_MAP.md                # Merge targets, order & preservation rules
+│   └── STYLE_EXAMPLES.md           # Before/after examples for all 5 styles
 ├── templates/
-│   ├── SOUL.template.md            # Character-agnostic soul skeleton
+│   ├── SOUL.template.md            # Soul skeleton with folded always-on rules
 │   ├── TONE_RULES.md               # Anti-robot phrasing & pacing rules
 │   ├── VOICE_STYLE.md              # Spoken-first rules for voice mode
 │   └── MODES.md                    # Chat / Work / Code / Learn separation
@@ -60,9 +71,9 @@ muse-soul-kit/
 │   ├── 04_focused.md
 │   └── 05_sweet.md
 └── skills/
-    ├── role-builder/SKILL.md       # Interactive Q&A to generate SOUL.md
-    ├── anti-ai-tone/SKILL.md       # Self-check skill for natural phrasing
-    └── action-gate/SKILL.md        # Act on defaults; stop over-asking
+    ├── role-builder/SKILL.md       # On-demand interactive SOUL.md builder
+    ├── anti-ai-tone/SKILL.md       # Optional standalone copy (prefer SOUL.md)
+    └── action-gate/SKILL.md        # Optional standalone copy (prefer SOUL.md)
 ```
 
 ## Disclaimer
