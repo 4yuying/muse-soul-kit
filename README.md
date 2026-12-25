@@ -21,13 +21,13 @@ When people build an AI partner in Muse, three problems happen fast:
 
 ---
 
-## Safe Installation Workflow (v0.1.0)
+## Safe Installation Workflow (v0.1.1)
 
 No scripts are executed automatically (see [`install-manifest.json`](./install-manifest.json)).
 
-1. **Read-only inspect** (pinned release tag `v0.1.0`):
+1. **Read-only inspect** (pinned release tag `v0.1.1`):
    ```bash
-   git clone --branch v0.1.0 --depth 1 https://github.com/4yuying/muse-soul-kit.git
+   git clone --branch v0.1.1 --depth 1 https://github.com/4yuying/muse-soul-kit.git
    ```
    Review `install-manifest.json`, [`docs/MERGE_MAP.md`](./docs/MERGE_MAP.md), and any file you plan to adopt.
 2. **Back up** your current `SOUL.md` (e.g., copy to `SOUL.backup.md`).
