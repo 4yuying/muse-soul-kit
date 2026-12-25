@@ -2,6 +2,13 @@
 
 All notable changes to `muse-soul-kit` are documented in this file.
 
+## [0.2.0] - 2026-12-25
+
+### Added
+- `templates/VOICE_CALIBRATION.md` with Voice Sample matching, expanded AI-slop tell checklist (inspired by `blader/humanizer`, MIT), and conviction trade-off / pushback rules.
+- Updated `docs/MERGE_MAP.md` and `install-manifest.json` with `VOICE_CALIBRATION.md`.
+- Release checksums published as `SHA256SUMS.txt` on the `v0.2.0` GitHub Release.
+
 ## [0.1.1] - 2026-12-25
 
 ### Added
