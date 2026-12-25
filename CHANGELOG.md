@@ -2,6 +2,13 @@
 
 All notable changes to `muse-soul-kit` are documented in this file.
 
+## [0.3.0] - 2026-12-25
+
+### Added
+- `templates/SOUL_ANCHOR.md` — 5-line mid-conversation re-anchor card to restore persona & tone after 30+ turns without re-pasting all of `SOUL.md`.
+- Updated `docs/MERGE_MAP.md`, `install-manifest.json`, and READMEs.
+- Release checksums published as `SHA256SUMS.txt` on the `v0.3.0` GitHub Release.
+
 ## [0.2.0] - 2026-12-25
 
 ### Added

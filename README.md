@@ -21,13 +21,13 @@ When people build an AI partner in Muse, three problems happen fast:
 
 ---
 
-## Safe Installation Workflow (v0.2.0)
+## Safe Installation Workflow (v0.3.0)
 
 No scripts are executed automatically (see [`install-manifest.json`](./install-manifest.json)).
 
-1. **Read-only inspect** (pinned release tag `v0.2.0`):
+1. **Read-only inspect** (pinned release tag `v0.3.0`):
    ```bash
-   git clone --branch v0.2.0 --depth 1 https://github.com/4yuying/muse-soul-kit.git
+   git clone --branch v0.3.0 --depth 1 https://github.com/4yuying/muse-soul-kit.git
    ```
    Review `install-manifest.json`, [`docs/MERGE_MAP.md`](./docs/MERGE_MAP.md), and any file you plan to adopt.
 2. **Back up** your current `SOUL.md` (e.g., copy to `SOUL.backup.md`).
@@ -64,6 +64,7 @@ muse-soul-kit/
 │   ├── TONE_RULES.md               # Anti-robot phrasing & pacing rules
 │   ├── VOICE_STYLE.md              # Spoken-first rules for voice mode
 │   ├── VOICE_CALIBRATION.md        # Voice samples, AI-slop check & pushback rules
+│   ├── SOUL_ANCHOR.md              # 5-line mid-chat re-anchor card
 │   └── MODES.md                    # Chat / Work / Code / Learn separation
 ├── styles/
 │   ├── 01_default.md

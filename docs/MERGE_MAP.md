@@ -12,6 +12,7 @@ Use this map when merging `muse-soul-kit` assets into an existing or new Meta Mu
 | [`templates/VOICE_STYLE.md`](../templates/VOICE_STYLE.md) | `SOUL.md` (Voice Mode subsection) | 4 | Optional | Include only if you use Muse voice/audio mode. Keep clear that it applies strictly to **spoken** replies, not typed Markdown reports. |
 | [`templates/VOICE_CALIBRATION.md`](../templates/VOICE_CALIBRATION.md) | `SOUL.md` (above `TONE_RULES.md`) | 5 | Optional (**High ROI**) | Add 2–3 real voice samples + trade-off pushback rules (inspired by `blader/humanizer`, MIT). |
 | [`templates/TONE_RULES.md`](../templates/TONE_RULES.md) | `SOUL.md` (Very bottom) | 6 | **Recommended** | Place last so phrasing rules stay crisp. If you already banned specific phrases, merge lists instead of deleting yours. |
+| [`templates/SOUL_ANCHOR.md`](../templates/SOUL_ANCHOR.md) | In-chat paste (30+ turns) | — | Optional | Do not duplicate into `SOUL.md`; paste directly into long chats only when voice drifts. |
 
 ## Existing `SOUL.md` Preservation Rules
 

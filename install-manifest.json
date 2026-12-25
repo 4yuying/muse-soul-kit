@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "module": "muse-soul-kit",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "autoExecuteScripts": false,
   "skills": [
     {
@@ -36,6 +36,7 @@
         "templates/MODES.md",
         "templates/VOICE_STYLE.md",
         "templates/VOICE_CALIBRATION.md",
+        "templates/SOUL_ANCHOR.md",
         "styles/01_default.md .. 05_sweet.md"
       ],
       "note": "Always back up existing SOUL.md and confirm diff before merging."
